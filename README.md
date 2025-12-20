@@ -221,18 +221,6 @@ You should see entries with your custom SIDs (e.g. `1000001`, `1000002`, `100000
 
 ---
 
-## Evidence (Screenshots / Logs)
-
-The `docs/` directory (optional) can include:
-
-- `lab-diagram.png` – diagram of Ubuntu (Snort) and Kali on VirtualBox with NAT + Host‑only networking.  
-- `snort-console.png` – screenshot of Snort console output showing ICMP and SYN scan alerts.  
-- `snort-alert-fast.png` – screenshot of `tail /var/log/snort/snort.alert.fast` showing timestamps, SIDs, messages, and IP/port information.
-
-These demonstrate end‑to‑end detection: traffic from Kali → Snort on Ubuntu → alerts logged and available for analysis.
-
----
-
 ## Skills Demonstrated
 
 - Designing and implementing a **two‑VM security lab** with VirtualBox networking (NAT for internet, Host‑only for monitored lab traffic).  
